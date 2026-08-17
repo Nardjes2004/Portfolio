@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { FaDownload } from "react-icons/fa";
+import cv from "../../assets/Nardjes Anane.pdf";
 
 const Hero = () => {
   return (
@@ -82,7 +83,9 @@ const Hero = () => {
               Explore Projects
             </button>
 
-            <button
+            <a
+  href={cv}
+  download="Nardjes_Anane_CV.pdf"
   className="
     flex
     items-center
@@ -111,7 +114,7 @@ const Hero = () => {
 >
   <FaDownload />
   Download CV
-</button>
+</a>
 
           </div>
 

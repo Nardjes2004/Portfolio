@@ -1,7 +1,7 @@
-import chatbot from "../assets/projects/chatbot.png";
+import chatbot from "../assets/projects/chatbot3.png";
 import management from "../assets/projects/management.png";
-import ecommerce from "../assets/projects/ecommerce.png";
-import events from "../assets/projects/events.png";
+import ecommerce from "../assets/projects/ecommerce.jpeg";
+import events from "../assets/projects/events.jpeg";
 
 export const projects = [
   {
@@ -33,8 +33,8 @@ export const projects = [
     technologies: [
       "Angular",
       "PrimeNG",
-      "Java",
-      "Eclipse",
+      "NodeJS",
+      "PhpMyAdmin",
       "MySQL",
     ],
     github: "https://github.com/Nardjes2004/PFE",

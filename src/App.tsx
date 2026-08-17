@@ -1,6 +1,11 @@
 import About from "./components/About/About";
 import Hero from "./components/Hero/Hero";
 import Navbar from "./components/Navbar/Navbar";
+import Projects from "./components/Projects/Projects";
+import Skills from "./components/Skills/Skills";
+import Experience from "./components/Experience/Experience";
+import Contact from "./components/Contact/Contact";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   return (
@@ -9,20 +14,11 @@ function App() {
         <Navbar />
         <Hero />
         <About />
-
-        {/* Hero */}
-
-        {/* About */}
-
-        {/* Skills */}
-
-        {/* Projects */}
-
-        {/* Experience */}
-
-        {/* Contact */}
-
-        {/* Footer */}
+        <Projects />
+        <Skills />
+        <Experience />
+        <Contact />
+       <Footer />
       </main>
     </>
   );

@@ -49,6 +49,18 @@ const Navbar = () => {
         {/* ================= NAVIGATION ================= */}
 
         <ul className="hidden md:flex items-center gap-10 font-medium text-[var(--text-muted)]">
+          <li>
+            <a
+              href="#hero"
+              className="
+                transition-all
+                duration-300
+                hover:text-[var(--primary)]
+              "
+            >
+              Home
+            </a>
+          </li>
 
           <li>
             <a
@@ -75,6 +87,7 @@ const Navbar = () => {
               Projects
             </a>
           </li>
+          
 
           <li>
             <a
@@ -88,6 +101,14 @@ const Navbar = () => {
               Skills
             </a>
           </li>
+          <li>
+  <a
+    href="#experience"
+    className="cursor-pointer transition duration-300 hover:text-[var(--primary)]"
+  >
+    Experience
+  </a>
+</li>
 
           <li>
             <a
