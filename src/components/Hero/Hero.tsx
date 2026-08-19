@@ -61,7 +61,7 @@ const Hero = () => {
           </p>
 <br />
           <div className="mt-20 flex flex-wrap gap-5">
-
+<a href="#projects">
             <button
               className="
                 rounded-full
@@ -82,6 +82,7 @@ const Hero = () => {
             >
               Explore Projects
             </button>
+            </a>
 
             <a
   href={cv}
@@ -183,7 +184,7 @@ const Hero = () => {
               </p>
 
               <p className="text-[var(--text)] text-lg">
-                Nardjes Anane
+                ANANE Nardjes
               </p>
 
               <p className="text-[var(--text-muted)]">

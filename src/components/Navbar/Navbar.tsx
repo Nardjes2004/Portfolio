@@ -43,7 +43,7 @@ const Navbar = () => {
             hover:text-[var(--primary)]
           "
         >
-          Anane NARDJES
+          ANANE Nardjes
         </a>
 
         {/* ================= NAVIGATION ================= */}
